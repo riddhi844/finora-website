@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finora by Cloudhills Labs | Financial management platform concept</title>
+<meta name="description" content="Finora is a proposed financial management platform from Cloudhills Labs Private Limited.">
+<link rel="icon" href="assets/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="36" height="36"><span>Finora<small>by Cloudhills Labs</small></span></a>
+ <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i><i></i></button>
+ <nav id="nav" aria-label="Main"><a href="#features">Features</a><a href="#workspace">Workspace</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a class="btn" href="#interest">Register interest</a></nav>
+</div></header>
+<main id="main">
+<section id="top" class="wrap hero">
+ <div><h1>Building a clearer way to manage business money</h1>
+ <p class="lead">Cloudhills Labs is an early-stage startup building Finora, a proposed FinTech platform designed to bring income, expenses, invoices and cash flow together for growing businesses.</p>
+ <p class="actions"><a class="btn" href="#interest">Register interest</a><a class="btn ghost" href="#workspace">View the concept</a></p></div>
+ <div class="app" aria-hidden="true">
+  <div class="app-top"><i></i><i></i><i></i><span>Finora workspace (concept)</span></div>
+  <div class="kpis"><div>Income<b>₹ 1,00,000</b></div><div>Expenses<b>₹ 40,000</b></div><div class="on">Net<b>₹ 60,000</b></div></div>
+  <div class="bars"><u style="--h:35%"></u><u style="--h:55%"></u><u style="--h:45%"></u><u style="--h:70%"></u><u style="--h:62%"></u><u style="--h:95%"></u></div>
+  <p class="toast">Invoice draft ready for review</p><p class="note">Illustrative sample data</p>
+ </div>
+</section>
+<section id="problem" class="dark"><div class="wrap split">
+ <div><h2>Financial records are often scattered</h2><img class="art" src="assets/scattered.svg" width="480" height="300" alt="Loose, disconnected financial documents" loading="lazy"></div>
+ <ul class="rows"><li><b>Separate spreadsheets</b>Income and expenses live in different files.</li><li><b>Manual follow-ups</b>Invoice status has to be checked by hand.</li><li><b>Late visibility</b>Cash position becomes clear only after records are compiled.</li></ul>
+</div></section>
+<section id="solution" class="wrap center">
+ <h2>Meet Finora, one workspace for everyday finance</h2>
+ <p class="lead">The concept connects your records so that each view draws on the same information.</p>
+ <img class="art" src="assets/connected.svg" width="480" height="300" alt="Three records linked to one workspace" loading="lazy"><ul class="flow"><li>Income</li><li>Expenses</li><li>Invoices</li><li class="hub">Finora</li></ul>
+</section>
+<section id="features" class="tint"><div class="wrap">
+ <h2>Planned platform features</h2>
+<div class="split"> <div class="acc">
+  <details name="feature" open><summary>Income and expense tracking</summary><p>Designed to record and categorise money coming in and going out.</p></details>
+  <details name="feature"><summary>Invoice management</summary><p>Intended to help you prepare invoices and follow their status.</p></details>
+  <details name="feature"><summary>Cash flow overview</summary><p>Planned charts showing how money moves over a chosen period.</p></details>
+  <details name="feature"><summary>Reports</summary><p>Proposed summaries you could review with your team or accountant.</p></details>
+ </div>
+<div id="previews" aria-live="polite"><div class="preview card"><h3>Expense log</h3><ul class="list"><li>Office rent<span class="tag">Rent</span></li><li>Internet<span class="tag">Utilities</span></li><li>Design tool<span class="tag">Software</span></li></ul><p class="note">Sample data</p></div><div class="preview card" hidden><h3>Invoices</h3><ul class="list"><li>Sample invoice A<span class="tag">Paid</span></li><li>Sample invoice B<span class="tag">Pending</span></li><li>Sample invoice C<span class="tag">Draft</span></li></ul><p class="note">Sample data</p></div><div class="preview card" hidden><h3>Cash flow</h3><ul class="list"><li>Money in<span class="tag">₹ 1,00,000</span></li><li>Money out<span class="tag">₹ 40,000</span></li><li>Net<span class="tag">₹ 60,000</span></li></ul><p class="note">Sample data</p></div><div class="preview card" hidden><h3>Report outline</h3><ul class="list"><li>Income summary<span class="tag">Included</span></li><li>Expense summary<span class="tag">Included</span></li><li>Invoice status<span class="tag">Included</span></li></ul><p class="note">Sample data</p></div></div></div></div></section>
+<section id="workspace" class="wrap">
+ <h2>A preview of the workspace</h2>
+ <p class="note">Concept design with illustrative sample data.</p>
+ <div class="tabs" role="group" aria-label="Sample period"><button aria-pressed="true" data-p="month">Month</button><button aria-pressed="false" data-p="quarter">Quarter</button></div>
+ <div class="dash">
+  <div class="card wide"><h3>Financial overview</h3><p class="big" data-m="60000" data-q="180000">₹ 60,000</p><p class="note">Sample net position</p></div>
+  <div class="card"><h3>Income</h3><p class="big" data-m="100000" data-q="300000">₹ 1,00,000</p></div>
+  <div class="card"><h3>Expenses</h3><p class="big" data-m="40000" data-q="120000">₹ 40,000</p></div>
+  <div class="card wide"><h3>Cash flow</h3><svg viewBox="0 0 300 100" role="img" aria-label="Sample cash flow line rising over six periods"><path d="M0 80L60 62 120 70 180 42 240 48 300 15V100H0Z" fill="#dfeadf"/><path d="M0 80L60 62 120 70 180 42 240 48 300 15" fill="none" stroke="#2f6b47" stroke-width="3"/></svg></div>
+  <div class="card"><h3>Invoice status</h3><ul class="list"><li>Sample invoice A<span class="tag">Paid</span></li><li>Sample invoice B<span class="tag warn">Pending</span></li></ul></div>
+  <div class="card"><h3>Recent transactions</h3><ul class="list"><li>Client payment<span>+ ₹ 25,000</span></li><li>Software<span>− ₹ 2,000</span></li></ul></div>
+ </div>
+</section>
+<section id="how" class="tint"><div class="wrap">
+ <h2>How Finora is designed to work</h2>
+ <ol class="steps"><li><h3>Add your records</h3><p>Enter income, expenses and invoices in one place.</p></li><li><h3>Organise them</h3><p>Group entries into categories that match your business.</p></li><li><h3>Review the picture</h3><p>Check cash flow and invoice status before deciding.</p></li></ol>
+</div></section>
+<section id="why" class="wrap split">
+ <div><h2>Why Finora</h2><img class="art" src="assets/clarity.svg" width="480" height="300" alt="A simple chart with a check mark" loading="lazy"></div>
+ <div class="why"><div><h3>One source</h3><p>Fewer places to search for a record.</p></div><div><h3>Plain language</h3><p>Views intended for owners, not only accountants.</p></div><div><h3>Clear status</h3><p>Designed to show what still needs attention.</p></div><div><h3>Built with feedback</h3><p>The concept can be shaped by early users.</p></div></div>
+</section>
+<section id="faq" class="tint"><div class="wrap split">
+ <h2>Questions and answers</h2>
+ <div class="acc">
+  <details><summary>Is Finora available now?</summary><p>No. Finora is a proposed product concept, and the features shown are not yet operational.</p></details>
+  <details><summary>Who is it intended for?</summary><p>Growing businesses that want a clearer view of their financial records.</p></details>
+  <details><summary>Are the dashboard figures real?</summary><p>No. They are sample values that illustrate the design.</p></details>
+  <details><summary>Who is building Finora?</summary><p>Cloudhills Labs Private Limited.</p></details>
+ </div>
+</div></section>
+<section id="interest" class="wrap"><div class="cta">
+ <h2>Help shape Finora</h2><p>Tell us what your business needs from a finance workspace.</p>
+ <a class="btn light" href="tel:+917852084620">Call Cloudhills Labs</a>
+</div></section>
+</main>
+<footer id="contact"><div class="wrap foot">
+ <div><b>Cloudhills Labs Private Limited</b><p>Co Nitm, Saitsohpen, Sohra, East Khasi Hills, Cherrapunjee<br>Meghalaya, India, 793108</p>
+<p>Mobile: <a href="tel:+917852084620">+91 78520 84620</a><br>Website: <a href="https://hillsclolab.in">hillsclolab.in</a></p>
+<p>Business Executive: Sarwan Kumar<br>Directors: Yedhukrishna Y, Sai Krishna Enukonda<br>Date of Incorporation: 21 December 2026</p></div>
+ <nav aria-label="Footer"><a href="#features">Features</a><a href="#how">How it works</a><a href="#faq">FAQ</a></nav>
+ <div><button class="link" data-open="privacy">Privacy Policy</button><button class="link" data-open="terms">Terms of Service</button></div>
+</div><p class="wrap note">© 2026 Cloudhills Labs Private Limited</p></footer>
+<dialog id="privacy"><h2>Privacy Policy</h2><p>[Add your approved privacy policy before launch.]</p><form method="dialog"><button class="btn">Close</button></form></dialog>
+<dialog id="terms"><h2>Terms of Service</h2><p>[Add your approved terms before launch.]</p><form method="dialog"><button class="btn">Close</button></form></dialog>
+<script src="script.js"></script>
+</body></html>
